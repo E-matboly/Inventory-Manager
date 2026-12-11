@@ -1,0 +1,3 @@
+using System.ComponentModel.DataAnnotations;
+namespace InventoryManager.Models;
+public class Product { public int Id {get;set;} [Required,MaxLength(120)] public string Name {get;set;}=""; [Required,MaxLength(40)] public string SKU {get;set;}=""; [Range(typeof(decimal),"0.01","9999999999999999.99")] public decimal Price {get;set;} [Range(0,int.MaxValue)] public int StockQuantity {get;set;} [Required] public int CategoryId {get;set;} [Required] public int BrandId {get;set;} [Required] public int SupplierId {get;set;} public Category? Category {get;set;} public Brand? Brand {get;set;} public Supplier? Supplier {get;set;} public string StockStatus => StockQuantity==0?"Out of stock":StockQuantity<=5?"Low stock":"In stock"; }

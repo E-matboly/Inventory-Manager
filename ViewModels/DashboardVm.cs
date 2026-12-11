@@ -1,0 +1,1 @@
+using InventoryManager.Models; namespace InventoryManager.ViewModels; public class DashboardVm { public int Products {get;set;} public int Suppliers {get;set;} public int Categories {get;set;} public int Brands {get;set;} public List<Product> LowStock {get;set;}=new(); }

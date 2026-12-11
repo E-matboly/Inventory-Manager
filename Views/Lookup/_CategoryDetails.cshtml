@@ -1,0 +1,2 @@
+@model Category
+<h5>@Model.Name</h5><p>@Model.Description</p><p class="text-muted">Category ID: @Model.Id</p><button class="btn btn-primary" onclick="lookupForm('categories',@Model.Id)">Edit</button>

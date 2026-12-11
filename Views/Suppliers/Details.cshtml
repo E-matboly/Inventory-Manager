@@ -1,0 +1,2 @@
+@model Supplier
+@{ViewData["Title"]="Supplier details";}<h1>@Model.Name</h1><p>Email: @Model.Email</p><p>Phone: @Model.Phone</p><p>Linked products: @Model.Products.Count</p><a asp-controller="Products" asp-action="Index" asp-route-supplierId="@Model.Id" class="btn btn-primary">View supplier products</a> <a asp-action="Index" class="btn btn-secondary">Back</a>

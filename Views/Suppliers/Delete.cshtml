@@ -1,0 +1,2 @@
+@model Supplier
+@{ViewData["Title"]="Delete supplier";}<h1>Delete supplier</h1><div class="alert alert-warning">Delete @Model.Name?</div><form asp-action="Delete" method="post"><input type="hidden" name="id" value="@Model.Id"/><button class="btn btn-danger">Confirm delete</button> <a asp-action="Index" class="btn btn-secondary">Cancel</a></form>
